@@ -4,6 +4,8 @@ Accessible color themes for [Claude Code](https://code.claude.com), built in the
 
 Each theme is a small JSON file that overrides Claude Code's color tokens on top of a `dark` or `light` base preset — no build step, drop it in and switch with `/theme`.
 
+![The Claude Code /theme picker showing the collection — 001-D · Mars, 001-L · Mercury and more — with a live diff preview](assets/cover.png)
+
 ## Themes
 
 | Code | Name | Mode | Signature | Background |
