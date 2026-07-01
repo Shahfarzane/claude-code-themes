@@ -1,0 +1,16 @@
+{
+  "name": "claude-code-themes",
+  "description": "Accessible, OKLCH-built color themes for Claude Code — tuned for readable contrast and easy on the eyes.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Shahfarzane",
+    "url": "https://github.com/Shahfarzane"
+  },
+  "homepage": "https://github.com/Shahfarzane/claude-code-themes",
+  "repository": "https://github.com/Shahfarzane/claude-code-themes",
+  "license": "MIT",
+  "keywords": ["theme", "claude-code", "oklch", "accessible", "dark", "light"],
+  "experimental": {
+    "themes": "./themes/"
+  }
+}
